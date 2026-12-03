@@ -1,0 +1,1 @@
+Essence20 FX is an unofficial fan module. Essence20, Power Rangers, Transformers, G.I. Joe, My Little Pony and Welcome to Night Vale belong to their owners; this module ships none of their art, logos or sounds. · [README](https://github.com/JFranklin3000/essence20-fx/blob/main/README.md) · [Issues](https://github.com/JFranklin3000/essence20-fx/issues)
